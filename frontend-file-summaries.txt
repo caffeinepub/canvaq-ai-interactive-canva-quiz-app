@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up providers (ThemeProvider, QueryClientProvider), manages quiz reset state via a key prop, and renders the app layout with Header (passing reset callback), QuizPage, and Footer.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hook that fetches quiz questions from the backend actor.",
+  "frontend/src/pages/QuizPage.tsx": "Main quiz page component that starts directly with the first question upon loading, manages quiz state (current question, user answers, completion), and handles navigation and restart functionality without an intro screen.",
+  "frontend/src/components/Header.tsx": "Application header displaying the CanvaQ.ai logo and branding as a clickable button with hover effects (scale, rotation, gradient shift, sparkle animation) that triggers a callback to reset the quiz and return to home screen.",
+  "frontend/src/components/Footer.tsx": "Application footer with copyright notice and caffeine.ai attribution link.",
+  "frontend/src/components/QuizIntro.tsx": "Welcome screen component showing quiz overview, instructions, and start button with hero image and feature cards.",
+  "frontend/src/components/QuizQuestion.tsx": "Individual question display component with radio button options, progress indicator, and navigation buttons.",
+  "frontend/src/components/QuizResults.tsx": "Results screen showing score, percentage, detailed answer review with correct/incorrect indicators, and restart option.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized with vibrant purple/pink/teal palette suitable for educational content."
+}
